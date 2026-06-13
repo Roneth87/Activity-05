@@ -1,20 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Online Bookshop Catalog</title>
 </head>
+
 <body>
     <h1>📚Apex Bookshop & Stationers</h1>
     <p>Welcome to our bookshop.Use the quick links </p>
-<ul>
-    <li><a href="#">Story Books Section</a></li>
-    <li><a href="#">School Textbooks</a></li>
-    <li><a href="#">Quick Order Reservation</a></li>
-</ul>
+    <ul>
+        <li><a href="#">Story Books Section</a></li>
+        <li><a href="#">School Textbooks</a></li>
+        <li><a href="#">Quick Order Reservation</a></li>
+    </ul>
 
-<hr>
+    <hr>
     <h2>📖 Story Boosk Section</h2>
     <table border="2">
         <tr>
@@ -24,7 +26,8 @@
             <th>Availability</th>
         </tr>
         <tr>
-            <td><img src="assest\img\nAQTfKYNDGkvMmT0FXMPLwAemCAhjni5YZ1bc4faYhSg03NcveyJBDR7rl8HUfRnWSuQ-1jyP_bY8kUcYbK7O3qk180SIeDkRl8ThRwq-2bD8A0io7XPWkaHhKyrnYjXfjW7RwYQMPm1GxpY5LuGj3o7qbylmAJK6Sc-cW1a4100EvBkWPOthUDxBXoqArUL.jpg" width="70" height="100" alt="the secret island"></td>
+            <td><img src="assest\img\nAQTfKYNDGkvMmT0FXMPLwAemCAhjni5YZ1bc4faYhSg03NcveyJBDR7rl8HUfRnWSuQ-1jyP_bY8kUcYbK7O3qk180SIeDkRl8ThRwq-2bD8A0io7XPWkaHhKyrnYjXfjW7RwYQMPm1GxpY5LuGj3o7qbylmAJK6Sc-cW1a4100EvBkWPOthUDxBXoqArUL.jpg"
+                    width="70" height="100" alt="the secret island"></td>
             <td><b>The Secret Island</b><br>
                 Author:Enid Blyton <br><br>
                 An exciting adventure story about four children spending their holidays on a hidden island.
@@ -34,10 +37,12 @@
         </tr>
         <br>
         <tr>
-            <td><img src="assest\img\cudPpzEER_9poPxK49GPmmry2ALNx6XdTQ6iRl-FoDL2p0Y0sXRGmWRCrU94LL9CHwlv6XVu1a-ZO74tdThQGQTMvXQ_-QGimIcmU1cx5GOmrzLN3Z18zVgXHq4uPxA1W-C7Rfcs0GH83kFobt1IHCRgcIJjNrjqCbYO-4WSvrvvlb6dYKJmUr9SR7YQnedG.jpg" width="70" height="100" alt="Madol doova"></td>
+            <td><img src="assest\img\cudPpzEER_9poPxK49GPmmry2ALNx6XdTQ6iRl-FoDL2p0Y0sXRGmWRCrU94LL9CHwlv6XVu1a-ZO74tdThQGQTMvXQ_-QGimIcmU1cx5GOmrzLN3Z18zVgXHq4uPxA1W-C7Rfcs0GH83kFobt1IHCRgcIJjNrjqCbYO-4WSvrvvlb6dYKJmUr9SR7YQnedG.jpg"
+                    width="70" height="100" alt="Madol doova"></td>
             <td><b>Madol Doova</b><br>
                 Author:Martin Wickramasinghe <br><br>
-                Aclassic Sinhala novel translated into English.showcasting the lives of teenage boys on an isolated island.
+                Aclassic Sinhala novel translated into English.showcasting the lives of teenage boys on an isolated
+                island.
             </td>
             <td>Rs:600.00</td>
             <td><mark>In Stock</mark></td>
@@ -72,20 +77,41 @@
     </table>
     <p><a href="#">🔺Back to top</a></p>
     <hr>
-    
+    <h2>🛒 Quick Order Reservatio</h2>
+    <p>Fill out this form to reserve your books before comming to the store</p>
+    <fieldset>
+        <legend>Order Details</legend>
+        <form>
+            <label for="addm">Student Admission No:</label>
+            <br>
+            <input type="text" id="addm" placeholder="e.g.,ST-1234">
+            <br>
+            <br>
+            <label for="book">Select Book to Reserve:</label>
+            <br>
+            <select name="book" id="book">
+                <option value="The Secret Island">The Secret Island (Rs.850.00)</option>
+                <option value="Madol Doova">Madol Doova (Rs.600.00)</option>
+                <option value="ICT">ICT (Rs.450.00)</option>
+                <option value="Mathematics">Mathematics (Rs.520.00)</option>
+            </select>
+            <br>
+            <br>
+            <label for="date">Preferred Collection Date</label>
+            <br>
+            <input type="date" id="date">
+            <br>
+            <br>
+            <label for="text">Special Notes/ Instructions</label>
+            <br>
+            <textarea name="text" id="text" placeholder="Any special requirements..."></textarea>
+            <br>
+            <br>
+            <input type="submit" value="Submit Reservation"> <input type="reset" value="Reset Form">
+        </form>
+    </fieldset>
+    <p>&copy; 2026 Apex School Bookshop Management System.</p>
 
-
-
-
-
-
-
-
-
-
-
-
-
-    
 </body>
+
 </html>
